@@ -1,0 +1,9 @@
+{
+  "name": "school-chat",
+  "main": "index.js",
+  "compatibility_date": "2026-12-23",
+  "account_id": "0994fdd0a8b65fc85966dddc5f8895a5",
+  // AI-এর কোনো লোকাল সংস্করণ নেই, তাই কলগুলো Cloudflare-এ যায়
+  "ai": { "binding": "AI", "remote": true },
+  "vars": { "ALLOWED_ORIGINS": "http://localhost:5173,http://127.0.0.1:5173" }
+}
